@@ -14857,7 +14857,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 			major: 'Neutral',
 			minor: 'Chaos'
 		},
-		lore: 'A hideous female monster with poison fangs and snakes instead of hair. Her name is Greek for "terrible." After Perseus took her head, he offered it to the gods who helped hem slay her.',
+		lore: 'A hideous female monster with poison fangs and snakes instead of hair. Her name is Greek for "terrible." After Perseus took her head, he offered it to the gods who helped him slay her.',
 		origin: 'Greek culture',
 		lastGame: 'p4g'
 	},
