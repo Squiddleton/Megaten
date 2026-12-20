@@ -26373,7 +26373,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'A Persona of another story. He\'s Izanagi\'s rival and looks just like him. Magatsu means "calamity." Unlike Izanagi, who founded the land and brought order, he leads all back into chaos.',
 		origin: 'Shinto',
 		user: 'Tohru Adachi',
-		stage: 2,
+		stage: 1,
 		evoSkillName: null,
 		lastGame: 'p3r'
 	},
