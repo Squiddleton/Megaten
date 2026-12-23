@@ -521,7 +521,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Agnes',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Nuke'
 		},
 		arcana: 'Priestess',
 		race: 'Persona',
@@ -1543,7 +1543,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Priestess',
 		race: 'Persona',
@@ -2151,7 +2151,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Nuke'
 		},
 		arcana: 'Priestess',
 		race: 'Persona',
@@ -3960,7 +3960,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Artemisia',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Empress',
 		race: 'Persona',
@@ -4234,7 +4234,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Astarte',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Psy'
 		},
 		arcana: 'Empress',
 		race: 'Persona',
@@ -7534,7 +7534,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Caesar',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -7948,7 +7948,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Captain Kidd',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -8073,7 +8073,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Carmen',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Lovers',
 		race: 'Persona',
@@ -8190,7 +8190,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Castor',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Phys'
 		},
 		arcana: 'Hierophant',
 		race: 'Persona',
@@ -8336,7 +8336,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Célestine',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Lovers',
 		race: 'Persona',
@@ -8454,7 +8454,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Cendrillon',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Faith',
 		race: 'Persona',
@@ -8654,7 +8654,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Dark'
 		},
 		arcana: 'Strength',
 		race: 'Persona',
@@ -11351,7 +11351,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Diego',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -12326,7 +12326,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Ella',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Faith',
 		race: 'Persona',
@@ -14613,7 +14613,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Goemon',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -14865,7 +14865,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Gorokichi',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -15958,7 +15958,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Haraedo-no-Okami',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -16495,7 +16495,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Hecate',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Lovers',
 		race: 'Persona',
@@ -17086,7 +17086,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Hereward',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Dark'
 		},
 		arcana: 'Justice',
 		race: 'Persona',
@@ -17152,7 +17152,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Hermes',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -18905,7 +18905,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Io',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Lovers',
 		race: 'Persona',
@@ -19193,7 +19193,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Lovers',
 		race: 'Persona',
@@ -20410,7 +20410,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Jiraiya',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -20515,7 +20515,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Johanna',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Nuke'
 		},
 		arcana: 'Priestess',
 		race: 'Persona',
@@ -21055,7 +21055,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Kala-Nemi',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Justice',
 		race: 'Persona',
@@ -21348,7 +21348,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Kamu Susano-o',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -21470,7 +21470,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Kamui',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Star',
 		race: 'Persona',
@@ -21577,7 +21577,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Kamui-Moshiri',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Star',
 		race: 'Persona',
@@ -22977,7 +22977,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Kintoki-Douji',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Star',
 		race: 'Persona',
@@ -23395,7 +23395,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Priestess',
 		race: 'Persona',
@@ -25479,7 +25479,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Dark'
 		},
 		arcana: 'Justice',
 		race: 'Persona',
@@ -25925,7 +25925,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Lucy',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Psy'
 		},
 		arcana: 'Empress',
 		race: 'Persona',
@@ -28082,7 +28082,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Mercurius',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -28688,7 +28688,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Milady',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Psy'
 		},
 		arcana: 'Empress',
 		race: 'Persona',
@@ -30867,7 +30867,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Nemesis',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Justice',
 		race: 'Persona',
@@ -34186,7 +34186,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Palladion',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Almighty'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -34334,7 +34334,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Pandora',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Hope',
 		race: 'Persona',
@@ -34925,7 +34925,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Penthesilea',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Empress',
 		race: 'Persona',
@@ -35333,7 +35333,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Pithos',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Hope',
 		race: 'Persona',
@@ -35664,7 +35664,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Polydeuces',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -36181,7 +36181,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Psyche',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Almighty'
 		},
 		arcana: 'Hierophant',
 		race: 'Persona',
@@ -37508,7 +37508,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Robin Hood',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Justice',
 		race: 'Persona',
@@ -37604,7 +37604,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -38831,7 +38831,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -41062,7 +41062,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Almighty'
 		},
 		arcana: 'Fortune',
 		race: 'Persona',
@@ -41159,7 +41159,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Sumeo-Okami',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Priestess',
 		race: 'Persona',
@@ -41474,7 +41474,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -41580,7 +41580,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Suzuka Gongen',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -41813,7 +41813,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -41979,7 +41979,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Takehaya Susano-o',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -42085,7 +42085,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Takeji Zaiten',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Emperor',
 		race: 'Persona',
@@ -43702,7 +43702,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Tomoe',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Ice'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -44000,7 +44000,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Trismegistus',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Fire'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
@@ -45081,7 +45081,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Valjean',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Almighty'
 		},
 		arcana: 'Apostle',
 		race: 'Persona',
@@ -45248,7 +45248,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Vanadis',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Light'
 		},
 		arcana: 'Faith',
 		race: 'Persona',
@@ -46619,7 +46619,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'William',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Elec'
 		},
 		arcana: 'Chariot',
 		race: 'Persona',
@@ -47423,7 +47423,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Yamato Sumeragi',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Almighty'
 		},
 		arcana: 'Fortune',
 		race: 'Persona',
@@ -47582,7 +47582,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		],
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Almighty'
 		},
 		arcana: 'Fortune',
 		race: 'Persona',
@@ -49026,7 +49026,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Zorro',
 		affinities: {
 			skillPotential: null,
-			inherit: null
+			inherit: 'Wind'
 		},
 		arcana: 'Magician',
 		race: 'Persona',
