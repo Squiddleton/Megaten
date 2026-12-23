@@ -1901,7 +1901,7 @@ const skillData: AnySkillData[] = [
 		target: 'Self',
 		cost: 0,
 		buffs: {
-			Defense: 4
+			Defense: BuffValue.Maximize
 		},
 		auto: []
 	},
@@ -7846,7 +7846,7 @@ const skillData: AnySkillData[] = [
 		target: 'All Allies',
 		cost: 18,
 		buffs: {
-			Magic: 1
+			Magic: BuffValue.Increase
 		},
 		auto: []
 	},
