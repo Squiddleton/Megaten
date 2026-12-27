@@ -1651,9 +1651,6 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 	},
 	{
 		name: 'Ame-no-Uzume',
-		aliases: [
-			'Ame no Uzume'
-		],
 		affinities: {
 			skillPotential: {
 				Phys: -3,
@@ -47519,9 +47516,6 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 	},
 	{
 		name: 'Yamato Takeru',
-		aliases: [
-			'Yamato-Takeru'
-		],
 		affinities: {
 			skillPotential: null,
 			inherit: null
@@ -47577,8 +47571,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 	{
 		name: 'Yamato-Takeru - P4',
 		aliases: [
-			'Yamato-Takeru',
-			'Yamato Takeru'
+			'Yamato-Takeru'
 		],
 		affinities: {
 			skillPotential: null,
