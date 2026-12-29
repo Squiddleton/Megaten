@@ -286,6 +286,23 @@ const skillData: AnySkillData[] = [
 		criteria: null
 	},
 	{
+		name: 'Aim',
+		affinity: 'Gun',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 2
+		},
+		power: {
+			amount: 120,
+			display: 'Weak',
+			type: 'Physical'
+		},
+		target: 'One Foe',
+		series: 'smt'
+	},
+	{
 		name: 'Airstrike',
 		affinity: 'Gun',
 		type: 'ATTACK',
@@ -760,6 +777,25 @@ const skillData: AnySkillData[] = [
 		type: 'AUTOBUFF',
 		target: 'All Allies',
 		buff: 'Attack'
+	},
+	{
+		name: 'Autofire',
+		affinity: 'Gun',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 4
+		},
+		min: 2,
+		max: 4,
+		power: {
+			amount: 240,
+			display: 'Heavy',
+			type: 'Physical'
+		},
+		target: 'Random Foes',
+		series: 'smt'
 	},
 	{
 		name: 'Awakening',
@@ -1304,6 +1340,17 @@ const skillData: AnySkillData[] = [
 		},
 		target: 'All Foes',
 		series: 'persona'
+	},
+	{
+		name: 'Bombdi',
+		affinity: 'Recovery',
+		type: 'RECOVERY',
+		target: 'One Ally',
+		cost: 10,
+		ailments: [
+			'Bomb'
+		],
+		amount: null
 	},
 	{
 		name: 'Boogie-Woogie',
@@ -4056,6 +4103,23 @@ const skillData: AnySkillData[] = [
 		criteria: null
 	},
 	{
+		name: 'Feral Bite',
+		affinity: 'Phys',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 3
+		},
+		power: {
+			amount: 150,
+			display: 'Medium',
+			type: 'Physical'
+		},
+		target: 'One Foe',
+		series: 'smt'
+	},
+	{
 		name: 'Fierce Roar',
 		affinity: 'Support',
 		type: 'TAUNT',
@@ -4127,6 +4191,9 @@ const skillData: AnySkillData[] = [
 	},
 	{
 		name: 'Fire Block',
+		aliases: [
+			'Water Wall'
+		],
 		affinity: 'Support',
 		type: 'BARRIER',
 		target: 'All Allies',
@@ -5342,6 +5409,23 @@ const skillData: AnySkillData[] = [
 			type: 'Magic'
 		},
 		target: 'One Foe',
+		series: 'smt'
+	},
+	{
+		name: 'Happy Trigger',
+		affinity: 'Gun',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 42
+		},
+		power: {
+			amount: 185,
+			display: 'Heavy',
+			type: 'Physical'
+		},
+		target: 'All Foes',
 		series: 'smt'
 	},
 	{
@@ -8306,6 +8390,17 @@ const skillData: AnySkillData[] = [
 		chance: 70
 	},
 	{
+		name: 'Markdi',
+		affinity: 'Recovery',
+		type: 'RECOVERY',
+		target: 'One Ally',
+		cost: 10,
+		ailments: [
+			'Mark'
+		],
+		amount: null
+	},
+	{
 		name: 'Masquerade',
 		affinity: 'Phys',
 		type: 'ATTACK',
@@ -8530,7 +8625,8 @@ const skillData: AnySkillData[] = [
 		name: 'Me Patra',
 		aliases: [
 			'Amrita',
-			'Amrita Shower'
+			'Amrita Shower',
+			'Penpatra'
 		],
 		affinity: 'Recovery',
 		type: 'RECOVERY',
@@ -10225,7 +10321,7 @@ const skillData: AnySkillData[] = [
 		target: 'All Foes',
 		cost: 15,
 		ailments: [
-			'Confusion'
+			'Poison'
 		],
 		chance: 70
 	},
@@ -10568,6 +10664,16 @@ const skillData: AnySkillData[] = [
 		element: 'Psy'
 	},
 	{
+		name: 'Psycho Barrier',
+		affinity: 'Support',
+		type: 'BARRIER',
+		target: 'All Allies',
+		cost: 2,
+		barriers: [
+			'Mind Nullify'
+		]
+	},
+	{
 		name: 'Psycho Blast',
 		affinity: 'Psy',
 		type: 'ATTACK',
@@ -10603,6 +10709,9 @@ const skillData: AnySkillData[] = [
 	},
 	{
 		name: 'Pulinpa',
+		aliases: [
+			'Strength Song'
+		],
 		affinity: 'Ailment',
 		type: 'AILMENT',
 		target: 'One Foe',
@@ -11585,6 +11694,25 @@ const skillData: AnySkillData[] = [
 		unique: null
 	},
 	{
+		name: 'Roundhouse',
+		affinity: 'Phys',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 20
+		},
+		min: 1,
+		max: 3,
+		power: {
+			amount: 110,
+			display: 'Medium',
+			type: 'Physical'
+		},
+		target: 'Random Foes',
+		series: 'smt'
+	},
+	{
 		name: 'Roundtrip',
 		affinity: 'Elec',
 		type: 'ATTACK',
@@ -12089,6 +12217,23 @@ const skillData: AnySkillData[] = [
 		series: 'smt'
 	},
 	{
+		name: 'Shrapnel',
+		affinity: 'Gun',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 8
+		},
+		power: {
+			amount: 220,
+			display: 'Heavy',
+			type: 'Physical'
+		},
+		target: 'All Foes',
+		series: 'smt'
+	},
+	{
 		name: 'Silent Prayer',
 		affinity: 'Support',
 		type: 'SUPPORT',
@@ -12551,6 +12696,23 @@ const skillData: AnySkillData[] = [
 		stat: 'HP'
 	},
 	{
+		name: 'Squash',
+		affinity: 'Phys',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 12
+		},
+		power: {
+			amount: 160,
+			display: 'Weak',
+			type: 'Physical'
+		},
+		target: 'One Foe',
+		series: 'smt'
+	},
+	{
 		name: 'Stagnant Air',
 		affinity: 'Ailment',
 		type: 'AILMENT',
@@ -12968,6 +13130,23 @@ const skillData: AnySkillData[] = [
 		},
 		target: 'One Foe',
 		series: 'persona'
+	},
+	{
+		name: 'Tackle',
+		affinity: 'Phys',
+		type: 'ATTACK',
+		accuracy: 50,
+		cost: {
+			stat: 'HP',
+			amount: 12
+		},
+		power: {
+			amount: 130,
+			display: 'Medium',
+			type: 'Physical'
+		},
+		target: 'One Foe',
+		series: 'smt'
 	},
 	{
 		name: 'Tandava',
@@ -14294,6 +14473,25 @@ const skillData: AnySkillData[] = [
 		target: 'Self',
 		cost: null,
 		description: 'Obtain much more EXP after battles.'
+	},
+	{
+		name: 'Wrap Around',
+		affinity: 'Phys',
+		type: 'ATTACK',
+		accuracy: 98,
+		cost: {
+			stat: 'HP',
+			amount: 18
+		},
+		max: 1,
+		min: 3,
+		power: {
+			amount: 150,
+			display: 'Medium',
+			type: 'Physical'
+		},
+		target: 'Random Foes',
+		series: 'smt'
 	},
 	{
 		name: 'Wrath Tempest',

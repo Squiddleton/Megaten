@@ -1258,6 +1258,61 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'smt5v'
 	},
 	{
+		name: 'Alp',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Elec'
+		},
+		arcana: 'Devil',
+		race: 'Night',
+		level: 10,
+		hp: 63,
+		mp: 80,
+		stats: {
+			st: 5,
+			vi: 4,
+			ma: 8,
+			ag: 5,
+			lu: 2
+		},
+		learnset: [
+			{
+				name: 'Zionga',
+				level: 0
+			},
+			{
+				name: 'Dormina',
+				level: 0
+			},
+			{
+				name: 'Hama',
+				level: 0
+			},
+			{
+				name: 'Makakaja',
+				level: 0
+			},
+			{
+				name: 'Dia',
+				level: 0
+			}
+		],
+		resistances: {
+			Phys: 'Resist',
+			Gun: 'Resist',
+			Light: 'Resist',
+			Dark: 'Resist'
+		},
+		game: 'smtif',
+		alignment: {
+			major: 'Neutral',
+			minor: 'Neutral'
+		},
+		lore: 'A dream demon of German lore. They can transform into various animals and cause night terrors. Like other demons, they feed on blood, but will also drink milk from sleeping women.',
+		origin: 'German culture',
+		lastGame: 'other'
+	},
+	{
 		name: 'Alraune',
 		affinities: {
 			skillPotential: {
@@ -2507,6 +2562,62 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'Ninth of the nine orders of angels.\nThey are closest in nature to humans. They watch over individuals and warn those who stray from the path.',
 		origin: 'Abrahamic religions',
 		lastGame: 'smt4a'
+	},
+	{
+		name: 'Angra Mainyu',
+		aliases: [
+			'Ahriman',
+			'Angra Mainu'
+		],
+		affinities: {
+			skillPotential: null,
+			inherit: 'Almighty'
+		},
+		arcana: 'Tower',
+		race: 'Tyrant',
+		level: 82,
+		hp: 989,
+		mp: 517,
+		stats: {
+			st: 32,
+			vi: 23,
+			ma: 17,
+			ag: 19,
+			lu: 10
+		},
+		learnset: [
+			{
+				name: 'Maragidyne',
+				level: 0
+			},
+			{
+				name: 'Mudoon',
+				level: 0
+			},
+			{
+				name: 'Mazandyne',
+				level: 0
+			},
+			{
+				name: 'Samarecarm',
+				level: 0
+			}
+		],
+		resistances: {
+			Gun: 'Repel',
+			Ice: 'Repel',
+			Elec: 'Repel',
+			Light: 'Repel',
+			Dark: 'Repel'
+		},
+		game: 'smtif',
+		alignment: {
+			major: 'Dark',
+			minor: 'Chaos'
+		},
+		lore: 'A deity symbolizing evil in the dualistic cosmology of Zoroastrianism. On meeting his counterpart Spenta Mainyu, Angra Mainyu chose Evil out of the two principles of Good and Evil. Angra Mainyu went on to create scourges like winter, sickness and vice, as well as harmful creatures like Azi Dahaka. It is said that he fell into darkness but returned to fight Ahura Mazda again.',
+		origin: 'Zoroastrainism',
+		lastGame: 'smtif'
 	},
 	{
 		name: 'Aniel',
@@ -5072,6 +5183,62 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'smt5v'
 	},
 	{
+		name: 'Audrey',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Ailment'
+		},
+		arcana: null,
+		race: 'Wood',
+		level: 7,
+		hp: 29,
+		mp: 12,
+		stats: {
+			st: 2,
+			vi: 3,
+			ma: 4,
+			ag: 3,
+			lu: 6
+		},
+		learnset: [
+			{
+				name: 'Feral Bite',
+				level: 0
+			},
+			{
+				name: 'Sukunda',
+				level: 0
+			},
+			{
+				name: 'Sukukaja',
+				level: 0
+			},
+			{
+				name: 'Makakaja',
+				level: 0
+			},
+			{
+				name: 'Posumudi',
+				level: 0
+			}
+		],
+		resistances: {
+			Fire: 'Weak',
+			Ice: 'Weak',
+			Elec: 'Weak',
+			Light: 'Null',
+			Bind: 'Null'
+		},
+		game: 'smt2',
+		alignment: {
+			major: 'Dark',
+			minor: 'Neutral'
+		},
+		lore: null,
+		origin: 'American cinema',
+		lastGame: 'smt2'
+	},
+	{
 		name: 'Azazel',
 		affinities: {
 			skillPotential: {
@@ -5142,6 +5309,63 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'A leader of the Grigori, a group of angels who descended to earth to educate humans. He is said to have committed acts of defiance against God, such as being attracted to beautiful human daughters on earth and taking them as wives, and giving humans various truths of forbidden knowledge. Azazel imparted knowledge of armors, ornaments, and makeup, teaching men to fight and struggle and women to dress up and seduce men.',
 		origin: 'Abrahamic religions',
 		lastGame: 'smt5v'
+	},
+	{
+		name: 'Azhi Dahaka',
+		aliases: [
+			'Ahzi-Dahaka',
+			'Dahaka'
+		],
+		affinities: {
+			skillPotential: null,
+			inherit: 'Fire'
+		},
+		arcana: 'Strength',
+		race: 'Drake',
+		level: 65,
+		hp: 966,
+		mp: 217,
+		stats: {
+			st: 25,
+			vi: 22,
+			ma: 15,
+			ag: 15,
+			lu: 7
+		},
+		learnset: [
+			{
+				name: 'Fire Breath',
+				level: 0
+			},
+			{
+				name: 'Ice Breath',
+				level: 0
+			},
+			{
+				name: 'Poison Breath',
+				level: 0
+			},
+			{
+				name: 'Cleave',
+				level: 0
+			}
+		],
+		resistances: {
+			Fire: 'Resist',
+			Ice: 'Resist',
+			Elec: 'Resist',
+			Light: 'Resist',
+			Dark: 'Resist',
+			Bind: 'Resist'
+		},
+		game: 'smtif',
+		alignment: {
+			major: 'Dark',
+			minor: 'Chaos'
+		},
+		lore: 'Evil dragon and child of Angra Mainu. Uses 1000 spells.',
+		origin: 'Iranian culture',
+		lastGame: 'smtif'
 	},
 	{
 		name: 'Azrael',
@@ -6469,6 +6693,46 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'Fierce warriors of Norse origin who fight heedlessly and without fear.\nTheir name comes from their bearskin coats. They are also warriors of Odin.',
 		origin: 'Norse culture',
 		lastGame: 'sjr'
+	},
+	{
+		name: 'Betelgeuse',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Fire'
+		},
+		arcana: null,
+		race: 'Fallen',
+		level: 24,
+		hp: 137,
+		mp: 48,
+		stats: {
+			st: 10,
+			vi: 5,
+			ma: 6,
+			ag: 9,
+			lu: 4
+		},
+		learnset: [
+			{
+				name: 'Maragi',
+				level: 0
+			},
+			{
+				name: 'Agilao',
+				level: 0
+			}
+		],
+		resistances: {
+			Light: 'Null'
+		},
+		game: 'smt2',
+		alignment: {
+			major: 'Neutral',
+			minor: 'Chaos'
+		},
+		lore: 'A demon that possesses the ability to transform into various things, such as a fly, a giant monster, etc. He appears as a buffoonish demon in the film Beetlejuice directed by Tim Burton. In the movie, the teenagers could not pronounce Betelgeuse and said Beetlejuice.',
+		origin: 'American cinema',
+		lastGame: 'smt2'
 	},
 	{
 		name: 'Bicorn',
@@ -9340,6 +9604,57 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'p5r'
 	},
 	{
+		name: 'Chris the Car',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Dark'
+		},
+		arcana: null,
+		race: 'Foul',
+		level: 16,
+		hp: 168,
+		mp: 43,
+		stats: {
+			st: 10,
+			vi: 8,
+			ma: 4,
+			ag: 4,
+			lu: 2
+		},
+		learnset: [
+			{
+				name: 'Tackle',
+				level: 0
+			},
+			{
+				name: 'Poison Breath',
+				level: 0
+			},
+			{
+				name: 'Squash',
+				level: 0
+			}
+		],
+		resistances: {
+			Phys: 'Resist',
+			Gun: 'Resist',
+			Fire: 'Weak',
+			Ice: 'Null',
+			Elec: 'Resist',
+			Light: 'Weak',
+			Dark: 'Null',
+			Bind: 'Null'
+		},
+		game: 'smtif',
+		alignment: {
+			major: 'Dark',
+			minor: 'Chaos'
+		},
+		lore: null,
+		origin: 'American culture',
+		lastGame: 'smtif'
+	},
+	{
 		name: 'Chronos',
 		affinities: {
 			skillPotential: null,
@@ -9874,6 +10189,50 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'An ancient Out-Of-Place-Artifact found in Central and South America. It is said that if you collect 13 of them in one spot, the truth of the universe will be revealed.',
 		origin: 'European hoax',
 		lastGame: 'p5r'
+	},
+	{
+		name: 'Cthulhu',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Almighty'
+		},
+		arcana: null,
+		race: 'Vile',
+		level: 78,
+		hp: 999,
+		mp: 363,
+		stats: {
+			st: 32,
+			vi: 22,
+			ma: 18,
+			ag: 15,
+			lu: 11
+		},
+		learnset: [
+			{
+				name: 'Tetrakarn',
+				level: 0
+			}
+		],
+		resistances: {
+			Phys: 'Weak',
+			Gun: 'Weak',
+			Fire: 'Drain',
+			Ice: 'Drain',
+			Elec: 'Drain',
+			Force: 'Drain',
+			Light: 'Null',
+			Dark: 'Null',
+			Bind: 'Null'
+		},
+		game: 'smtif',
+		alignment: {
+			major: 'Dark',
+			minor: 'Law'
+		},
+		lore: 'The original ruler of Earth who arrived on this planet several hundred million years ago according to H.P. Lovecraft\'s "Cthulhu Mythos". This gargantuan monster stands several hundred meters in height, has a scaly, rubbery-looking body, possesses an octopus-like head, a face covered in feelers, wings like a bat, as well as hands and feet with massive claws. It is even said that Cthulhu\'s voice resonates like an unholy oboe and is so disturbing that humans who hear it ultimately losing[sic] their minds. It slumbers beneath the Pacific Ocean within the sunken city of R\'lyeh as it awaits its revival.',
+		origin: 'Cthulhu Mythos',
+		lastGame: 'smtif'
 	},
 	{
 		name: 'Cu Chulainn',
@@ -11145,6 +11504,9 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 	},
 	{
 		name: 'Demonica-C',
+		aliases: [
+			'Demonica'
+		],
 		affinities: {
 			skillPotential: null,
 			inherit: null
@@ -11191,6 +11553,9 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 	},
 	{
 		name: 'Demonica-L',
+		aliases: [
+			'Demonica'
+		],
 		affinities: {
 			skillPotential: null,
 			inherit: null
@@ -11237,6 +11602,9 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 	},
 	{
 		name: 'Demonica-N',
+		aliases: [
+			'Demonica'
+		],
 		affinities: {
 			skillPotential: null,
 			inherit: null
@@ -11810,6 +12178,48 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'A canine demon of Celtic mythology.\nCommanded by Gwyn, King of the Afterlife, she is said to be a hound with a red nose visible through even the mountain mist. The meaning of her name is uncertain and subject to much speculation, but the most common theory is "death\'s door," and she is thought to be the gatekeeper of the afterlife under Gwyn\'s reign.',
 		origin: 'Welsh culture',
 		lastGame: 'smt5v'
+	},
+	{
+		name: 'Drag Queen',
+		affinities: {
+			skillPotential: null,
+			inherit: null
+		},
+		arcana: null,
+		race: 'Undead',
+		level: 4,
+		hp: 50,
+		mp: 32,
+		stats: {
+			st: 4,
+			vi: 3,
+			ma: 4,
+			ag: 3,
+			lu: 4
+		},
+		learnset: [
+			{
+				name: 'Bufu',
+				level: 0
+			},
+			{
+				name: 'Pulinpa',
+				level: 0
+			}
+		],
+		resistances: {
+			Fire: 'Weak',
+			Light: 'Weak',
+			Dark: 'Null'
+		},
+		game: 'sh',
+		alignment: {
+			major: 'Dark',
+			minor: 'Neutral'
+		},
+		lore: 'Cross-dressing men who died while wearing their prefered outfits and became zombies. It is possible that these men in particular, and not all transvestites, have such an overwhelming devotion to their hobby that it ended up zombifying them in the afterlife.',
+		origin: 'Original',
+		lastGame: 'sh'
 	},
 	{
 		name: 'Dullahan',
@@ -13384,6 +13794,65 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'Jack Frost after he donned his Ice Vest and transformed into a superhero.\nLittle is known about him, but rumors says he was involved in a tragic incident and now burns with vengeance, though his heart is still frozen in sorrow. As Fate toys with the dark hero, what path will he choose? Mercy? Or vengeance?\nStill unable to come up with an answer, he continues his long battle, hiding that cool, cute face of his behind the mask.',
 		origin: 'Original',
 		lastGame: 'sjr'
+	},
+	{
+		name: 'Frost Five',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Recovery'
+		},
+		arcana: null,
+		race: 'Ranger',
+		level: 55,
+		hp: 55,
+		mp: 555,
+		stats: {
+			st: 12,
+			vi: 12,
+			ma: 12,
+			ag: 12,
+			lu: 12
+		},
+		learnset: [
+			{
+				name: 'Mabufula',
+				level: 0
+			},
+			{
+				name: 'Hamaon',
+				level: 0
+			},
+			{
+				name: 'Diarama',
+				level: 0
+			},
+			{
+				name: 'Rakukaja',
+				level: 0
+			},
+			{
+				name: 'Roundhouse',
+				level: 0
+			}
+		],
+		resistances: {
+			Phys: 'Repel',
+			Gun: 'Repel',
+			Fire: 'Repel',
+			Ice: 'Repel',
+			Elec: 'Repel',
+			Force: 'Repel',
+			Light: 'Repel',
+			Dark: 'Repel'
+		},
+		game: 'sh',
+		alignment: {
+			major: 'Neutral',
+			minor: 'Neutral'
+		},
+		lore: 'When the Strawberry, Blue Hawaii, Lemon, Melon, and Milk Frosts combine their powers, they form the superhero group Frost Five!\nBy covering one another\'s weaknesses, they are nearly invincible, but because none of their other abilities are particularly powerful, Dr. Thrill gave up on them and turned his research in a different direction.',
+		origin: 'Original',
+		lastGame: 'sh'
 	},
 	{
 		name: 'Futomimi',
@@ -23999,6 +24468,47 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'sjr'
 	},
 	{
+		name: 'Kudan',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Recovery'
+		},
+		arcana: null,
+		race: 'Rumor',
+		level: 51,
+		hp: 627,
+		mp: 369,
+		stats: {
+			st: 5,
+			vi: 17,
+			ma: 18,
+			ag: 30,
+			lu: 30
+		},
+		learnset: [
+			{
+				name: 'Diarahan',
+				level: 0
+			},
+			{
+				name: 'Null Phys',
+				level: 52
+			},
+			{
+				name: 'Endure',
+				level: 53
+			}
+		],
+		resistances: {
+			Gun: 'Drain'
+		},
+		game: 'raidou',
+		alignment: null,
+		lore: 'A cow with the face of a human that can speak human languages. It\'s born from other cows. It is said to be a terrible omen, leaving a prophecy certain to come true before dying.',
+		origin: 'Japanese folklore',
+		lastGame: 'other'
+	},
+	{
 		name: 'Kudlak',
 		affinities: {
 			skillPotential: {
@@ -25668,6 +26178,52 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'sjr'
 	},
 	{
+		name: 'Lost Name',
+		aliases: [
+			'Pascal'
+		],
+		affinities: {
+			skillPotential: null,
+			inherit: 'Almighty'
+		},
+		arcana: null,
+		race: 'Beast',
+		level: 63,
+		hp: 680,
+		mp: 96,
+		stats: {
+			st: 35,
+			vi: 24,
+			ma: 10,
+			ag: 30,
+			lu: 35
+		},
+		learnset: [
+			{
+				name: 'Samarecarm',
+				level: 0
+			},
+			{
+				name: 'Fire Breath',
+				level: 0
+			}
+		],
+		resistances: {
+			Gun: 'Resist',
+			Fire: 'Drain',
+			Ice: 'Weak',
+			Light: 'Resist'
+		},
+		game: 'smt2',
+		alignment: {
+			major: 'Neutral',
+			minor: 'Neutral'
+		},
+		lore: 'A dog-like demon the Liberators encountered in the Aura Gate. He is said to have been born from a certain legend, and appears unused to our world. Though he was being used as a watchdog by another demon, he was able to break free with the Liberators\' help. He is a trusty partner that will resolutely face down any foe. The Liberators started calling him "Lost Name" as he didn\'t have a name of his own.',
+		origin: 'Original',
+		lastGame: 'smt2'
+	},
+	{
 		name: 'Loup-garou',
 		affinities: {
 			skillPotential: {
@@ -25849,6 +26405,67 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'The Lord of Chaos who leads the fallen angels and, according to Christian tradition, is equated with Satan.\nHis name holds the meaning of "one who brings light" indicating that he was once the most beautiful of the archangels. However, it is said that he rebelled against the almighty Creator and chose to become a fallen angel.',
 		origin: 'Abrahamic religions',
 		lastGame: 'smt5v'
+	},
+	{
+		name: 'Lucifer Frost',
+		aliases: [
+			'Lucifrost'
+		],
+		affinities: {
+			skillPotential: null,
+			inherit: null
+		},
+		arcana: null,
+		race: 'Herald',
+		level: 81,
+		hp: 764,
+		mp: 362,
+		stats: {
+			st: 12,
+			vi: 25,
+			ma: 25,
+			ag: 25,
+			lu: 25
+		},
+		learnset: [
+			{
+				name: 'Mediarahan',
+				level: 0
+			},
+			{
+				name: 'Markdi',
+				level: 0
+			},
+			{
+				name: 'Petradi',
+				level: 0
+			},
+			{
+				name: 'Bombdi',
+				level: 0
+			},
+			{
+				name: 'Samarecarm',
+				level: 0
+			}
+		],
+		resistances: {
+			Gun: 'Weak',
+			Fire: 'Resist',
+			Ice: 'Resist',
+			Elec: 'Resist',
+			Force: 'Resist',
+			Light: 'Resist',
+			Bind: 'Resist'
+		},
+		game: 'sh',
+		alignment: {
+			major: 'Light',
+			minor: 'Law'
+		},
+		lore: 'More accurately, "Lucifer Wannabe Frost," this demon doesn\'t actually have much to do with Lucifer. A Jack Frost who betrayed the Frost clan, he was exiled to Hell, where he saw Lucifer frozen in his lake of tears. Believing that this demon was the fabled "Snow Overlord" he was searching for, he tried many different things and was eventually able to impersonate Lucifer. He then returned to Hell to become Lucifer\'s minion, but by then Lucifer had vanished.',
+		origin: 'Original',
+		lastGame: 'sh'
 	},
 	{
 		name: 'Lucifuge',
@@ -37305,6 +37922,41 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'smt5v'
 	},
 	{
+		name: 'Rastaman',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Recovery'
+		},
+		arcana: null,
+		race: 'Undead',
+		level: 18,
+		hp: 91,
+		mp: 62,
+		stats: {
+			st: 8,
+			vi: 7,
+			ma: 6,
+			ag: 7,
+			lu: 4
+		},
+		learnset: [],
+		resistances: {
+			Fire: 'Weak',
+			Ice: 'Resist',
+			Light: 'Weak',
+			Dark: 'Null',
+			Bind: 'Resist'
+		},
+		game: 'ds',
+		alignment: {
+			major: 'Dark',
+			minor: 'Neutral'
+		},
+		lore: 'A cheerful-looking zombie who roams the streets attacking people. His soul comes from Jamaica. He\'s proud of his dreadlocks and always has a smile on his face. His trademark is his beanie, covered in the raster colours popularised by Bob Marley.\nIt doesn\'t seem to take care of itself, letting a strange smell take over. If those near him are tricked by his cheerful appearance, he will take the chance and decapitate them.',
+		origin: 'Original',
+		lastGame: 'ds'
+	},
+	{
 		name: 'Red Rider',
 		affinities: {
 			skillPotential: {
@@ -37505,7 +38157,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		name: 'Robin Hood',
 		affinities: {
 			skillPotential: null,
-			inherit: 'Light'
+			inherit: 'Almighty'
 		},
 		arcana: 'Justice',
 		race: 'Persona',
@@ -42721,6 +43373,67 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'smt4a'
 	},
 	{
+		name: 'Terminator',
+		affinities: {
+			skillPotential: null,
+			inherit: 'Ailment'
+		},
+		arcana: null,
+		race: 'Messian',
+		level: 40,
+		hp: 438,
+		mp: 65,
+		stats: {
+			st: 18,
+			vi: 13,
+			ma: 4,
+			ag: 10,
+			lu: 6
+		},
+		learnset: [
+			{
+				name: 'Poison Breath',
+				level: 0
+			},
+			{
+				name: 'Shockbound',
+				level: 0
+			},
+			{
+				name: 'Autofire',
+				level: 0
+			},
+			{
+				name: 'Shrapnel',
+				level: 0
+			},
+			{
+				name: 'Self-destruct',
+				level: 0
+			}
+		],
+		resistances: {
+			Phys: 'Resist',
+			Gun: 'Resist',
+			Fire: 'Repel',
+			Ice: 'Repel',
+			Elec: 'Resist',
+			Force: 'Resist',
+			Light: 'Weak',
+			Dark: 'Repel',
+			Bind: 'Resist',
+			Almighty: 'Resist'
+		},
+		game: 'smt2',
+		alignment: {
+			major: 'Neutral',
+			minor: 'Law'
+		},
+		lore: null,
+		origin: 'Original',
+		lastGame: 'smt2'
+	},
+	{
 		name: 'Tezcatlipoca',
 		affinities: {
 			skillPotential: {
@@ -44429,6 +45142,47 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lastGame: 'p5r'
 	},
 	{
+		name: 'Tuna-Roa',
+		affinities: {
+			skillPotential: null,
+			inherit: null
+		},
+		arcana: null,
+		race: 'Drake',
+		level: 31,
+		hp: 267,
+		mp: 79,
+		stats: {
+			st: 12,
+			vi: 10,
+			ma: 7,
+			ag: 9,
+			lu: 5
+		},
+		learnset: [
+			{
+				name: 'Wrap Around',
+				level: 0
+			},
+			{
+				name: 'Fire Block',
+				level: 0
+			}
+		],
+		resistances: {
+			Elec: 'Repel',
+			Dark: 'Null'
+		},
+		game: 'sh',
+		alignment: {
+			major: 'Dark',
+			minor: 'Chaos'
+		},
+		lore: 'An eel-god in Polenisian legend.\nHe had a lover named Hina, but she eventually grew tired of him and left in search for a new lover, finding the hero Maui.\nTuna attacked Maui, but was torn to pieces. His head was buried and the first coconut tree sprouted from it.',
+		origin: 'Polynesian culture',
+		lastGame: 'sh'
+	},
+	{
 		name: 'Tuofei',
 		aliases: [
 			'Toufei'
@@ -45002,6 +45756,51 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 		lore: 'A white horse of Scottish legend, featuring a spiral horn on its forehead. This horn is said to make a panacea for all manner of ailments, but it will only open its heart to the purest of maidens, allowing only them to touch its body.',
 		origin: 'European culture',
 		lastGame: 'smt5v'
+	},
+	{
+		name: 'Urban Terror',
+		affinities: {
+			skillPotential: null,
+			inherit: null
+		},
+		arcana: null,
+		race: 'Foul',
+		level: 31,
+		hp: 255,
+		mp: 95,
+		stats: {
+			st: 8,
+			vi: 8,
+			ma: 8,
+			ag: 8,
+			lu: 8
+		},
+		learnset: [
+			{
+				name: 'Aim',
+				level: 0
+			},
+			{
+				name: 'Happy Trigger',
+				level: 0
+			},
+			{
+				name: 'Psycho Barrier',
+				level: 0
+			}
+		],
+		resistances: {
+			Phys: 'Repel',
+			Light: 'Null'
+		},
+		game: 'sh',
+		alignment: {
+			major: 'Dark',
+			minor: 'Chaos'
+		},
+		lore: 'Terrorists that have turned into demons. Death has taken away their ideals, but their ruthless training still leaves them driven to kill.\nThey now kill insdicriminately and destroy whatever they can find, preferring to do their damage in major metropolitan areas.',
+		origin: 'Original',
+		lastGame: 'sh'
 	},
 	{
 		name: 'Uriel',

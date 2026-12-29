@@ -39,7 +39,8 @@ for (const demon of Demon.array) {
 			console.log(`Demon ${demon.devName} learns skill ${skill.name} at unexpected level ${skill.level}`);
 	}
 
-	if (!demon.isPersona() && !demon.lore) {
+	const gameExceptions = ['smt2', 'smtif', 'p4g'];
+	if (!demon.lore && !gameExceptions.includes(demon.lastGame)) {
 		console.log(`Demon ${demon.devName} is missing expected lore`);
 	}
 

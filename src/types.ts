@@ -28,7 +28,7 @@ export interface AttackAilments {
 }
 
 /** Ailments' names (adjusted for consistency with SMT5) */
-export type AilmentName = 'Bind' | 'Brand' | 'Burn' | 'Charm' | 'Confusion' | 'Daze' | 'Death' | 'Despair' | 'Dizzy' | 'Down' | 'Enervate' | 'Exhaust' | 'Fear' | 'Freeze' | 'Hunger' | 'Mirage' | 'Mud' | 'Poison' | 'Rage' | 'Seal' | 'Shock' | 'Stone' | 'Stun' | 'Shroud' | 'Sick' | 'Sleep' | 'Strain';
+export type AilmentName = 'Bind' | 'Bomb' | 'Brand' | 'Burn' | 'Charm' | 'Confusion' | 'Daze' | 'Death' | 'Despair' | 'Dizzy' | 'Down' | 'Enervate' | 'Exhaust' | 'Fear' | 'Freeze' | 'Hunger' | 'Mark' | 'Mirage' | 'Mud' | 'Poison' | 'Rage' | 'Seal' | 'Shock' | 'Stone' | 'Stun' | 'Shroud' | 'Sick' | 'Sleep' | 'Strain';
 
 /* Resistances to damaging affinities */
 export type Resistance = 'Weak' | 'Resist' | 'Null' | 'Repel' | 'Drain';
@@ -63,7 +63,7 @@ export interface AttackPower extends BasePower {
 }
 
 /** Barriers formed by a Skill instance */
-export type Barrier = 'Painting' | 'Damage Down' | 'Repel Phys' | 'Repel Magic' | 'Shield of Justice' | 'Tetraja' | `${Exclude<DamagingAffinity, PersonaAffinity | 'Almighty'>} Nullify` | 'Absolute Evasion';
+export type Barrier = 'Painting' | 'Damage Down' | 'Repel Phys' | 'Repel Magic' | 'Shield of Justice' | 'Tetraja' | `${Exclude<DamagingAffinity, PersonaAffinity | 'Almighty'> | 'Mind'} Nullify` | 'Absolute Evasion';
 
 /** The method for calculating how multiple BoostSkill instances stack */
 export type BoostStack = '+' | 'x';
@@ -197,19 +197,19 @@ export type WallAffinity = Exclude<DamagingAffinity, SMTAffinity | 'Phys' | 'Gun
 /** Mainline Persona games */
 export type PersonaGame = 'p2' | 'p3' | 'p4' | 'p5';
 /** Mainline Shin Megami Tensei games */
-export type SMTGame = 'smt3' | 'smt4' | 'smt5';
+export type SMTGame = 'smtif' | 'smt2' | 'smt3' | 'smt4' | 'smt5';
 /** Spin-offs of SMT games */
-export type SMTSpinoff = 'sj' | 'sh2';
+export type SMTSpinoff = 'sj' | 'sh2' | 'sh' | 'ds' | 'raidou';
 /** Games that demon data can originate from */
 export type AnyGame = PersonaGame | SMTGame | SMTSpinoff;
 
-export type LastGame = 'smt5v' | 'p3r' | 'sh2' | 'p5s' | 'p5r' | 'smt3hd' | 'sjr' | 'smt4a' | 'smt4' | 'p4g' | 'p2ep' | 'p2is';
+export type LastGame = 'smt5v' | 'p3r' | 'sh2' | 'p5s' | 'p5r' | 'smt3hd' | 'sjr' | 'smt4a' | 'smt4' | 'p4g' | 'sh' | 'ds' | 'p2ep' | 'p2is' | 'smtif' | 'smt2' | 'other';
 
 /** Custom races for demons that originate in Persona games */
 export type PersonaRace = 'Persona' | 'Picaro' | 'Treasure';
 /** Demons' official races */
 export type SMTRace = 'Amatsu' | 'Avatar' | 'Avian' | 'Beast' | 'Brute' | 'Chaos' | 'Cyber' | 'Deity' | 'Devil' | 'Divine' | 'Dragon' | 'Drake' | 'Element' | 'Enigma' | 'Entity' | 'Fairy' | 'Fake' | 'Fallen' | 'Famed' | 'Femme' | 'Fiend' | 'Flight' | 'Food' | 'Foul' | 'Fury' | 'Genma' | 'Godly' | 'Haunt' | 'Herald' | 'Holy' | 'Jaki' | 'Jirae' | 'Kishin' | 'Kunitsu' | 'Lady'
-  | 'Matter' | 'Megami' | 'Meta' | 'Mitama' | 'Nahobino' | 'Night' | 'Nymph' | 'Panagia' | 'Primal' | 'Qadištu' | 'Raptor' | 'Reaper' | 'Rumor' | 'Snake' | 'Spirit' | 'Tenma' | 'Tree' | 'Tyrant' | 'UMA' | 'Undead' | 'Vermin' | 'Vile' | 'Wargod' | 'Wilder' | 'Wood' | 'Yoma' | 'Zealot' | '???';
+  | 'Matter' | 'Megami' | 'Messian' | 'Meta' | 'Mitama' | 'Nahobino' | 'Night' | 'Nymph' | 'Panagia' | 'Primal' | 'Qadištu' | 'Ranger' | 'Raptor' | 'Reaper' | 'Rumor' | 'Snake' | 'Spirit' | 'Tenma' | 'Tree' | 'Tyrant' | 'UMA' | 'Undead' | 'Vermin' | 'Vile' | 'Wargod' | 'Wilder' | 'Wood' | 'Yoma' | 'Zealot' | '???';
 /** Demons' races */
 export type AnyRace = PersonaRace | SMTRace;
 
