@@ -10230,7 +10230,7 @@ const demonData: (DemonData<true> | DemonData<false> | PersonaData)[] = [
 			major: 'Dark',
 			minor: 'Law'
 		},
-		lore: 'The original ruler of Earth who arrived on this planet several hundred million years ago according to H.P. Lovecraft\'s "Cthulhu Mythos". This gargantuan monster stands several hundred meters in height, has a scaly, rubbery-looking body, possesses an octopus-like head, a face covered in feelers, wings like a bat, as well as hands and feet with massive claws. It is even said that Cthulhu\'s voice resonates like an unholy oboe and is so disturbing that humans who hear it ultimately losing[sic] their minds. It slumbers beneath the Pacific Ocean within the sunken city of R\'lyeh as it awaits its revival.',
+		lore: 'The original ruler of Earth who arrived on this planet several hundred million years ago according to H.P. Lovecraft\'s "Cthulhu Mythos". This gargantuan monster stands several hundred meters in height, has a scaly, rubbery-looking body, possesses an octopus-like head, a face covered in feelers, wings like a bat, as well as hands and feet with massive claws. It is even said that Cthulhu\'s voice resonates like an unholy oboe and is so disturbing that humans who hear it ultimately losing their minds. It slumbers beneath the Pacific Ocean within the sunken city of R\'lyeh as it awaits its revival.',
 		origin: 'Cthulhu Mythos',
 		lastGame: 'smtif'
 	},
